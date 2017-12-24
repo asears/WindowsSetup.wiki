@@ -1,4 +1,4 @@
-Product|
+Product|Display
 ---     |---       
  | %SQL_PRODUCT_SHORT_NAME% SSIS 64Bit For SSDTBI
              | 64 Bit HP CIO Components Installer
