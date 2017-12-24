@@ -1,6 +1,5 @@
 Publisher                     | DisplayVersion  | ComputerName | DisplayName
------------------------------ | --------------- | ------------ | --------------------------------------------------------------------------------------
------------------------------------------
+----------------------------- | --------------- | ------------ | -----------------------------------------------------
 STMicroelectronics            | 06/08/2017 2.01 |              | Windows Driver Package - STMicroelectronics (WinUSB) STLinkWinUSB  (06/08/2017 2.01)
 STMicroelectronics            | 12/10/2013 1.0  |              | Windows Driver Package - STMicroelectronics (usbser) Ports  (12/10/2013 1.0)
 Igor Pavlov                   | 15.12           |              | 7-Zip 15.12 (x64)
