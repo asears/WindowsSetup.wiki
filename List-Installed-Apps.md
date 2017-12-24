@@ -1,4 +1,4 @@
-
+```
 <#
 
     .Synopsis
@@ -143,3 +143,5 @@ foreach($pc in $computers){
 #$array | Where-Object { $_.DisplayName } | select ComputerName, DisplayName, DisplayVersion, Publisher |  ConvertTo-Markdown |  Foreach {$_.TrimEnd()} | where {$_ -ne ""}
 
 $array | Where-Object { $_.DisplayName } | select  DisplayName,Empty-String   | ConvertTo-Markdown |  Foreach {$_.TrimEnd()} | where {$_ -ne ""} | Sort-Object
+
+```
