@@ -1,3 +1,36 @@
+```
+Get-Module | Select Name
+```
+
+Name                           
+----                           
+Azure                          
+Azure.Storage                  
+AzureAutomationAuthoringToolkit
+AzureRM.DataFactories          
+AzureRM.DataLakeAnalytics      
+AzureRM.DataLakeStore          
+AzureRM.Insights               
+AzureRM.KeyVault               
+AzureRM.OperationalInsights    
+AzureRM.Profile                
+ISE                            
+Microsoft.PowerShell.Management
+Microsoft.PowerShell.Security  
+Microsoft.PowerShell.Utility   
+Microsoft.WSMan.Management     
+PackageManagement              
+PowerShellGet                  
+PSWorkflow                     
+SQLASCMDLETS                   
+SQLASCMDLETS                   
+SQLASCMDLETS                   
+Sqlps                          
+SQLPS                          
+
+
+
+
 | ModuleType Version    Name                                ExportedCommands                                    |                                           |                               |                               |
 |---------------------------------------------------------------------------------------------------------------|-------------------------------------------|-------------------------------|-------------------------------|
 | ---------- -------    ----                                ----------------                                    |                                           |                               |                               |
